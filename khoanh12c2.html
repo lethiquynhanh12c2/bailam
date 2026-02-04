@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Kho ảnh lớp 12C2</title>
+
+<style>
+body{
+    margin:0;
+    font-family:"Segoe UI",sans-serif;
+    background: linear-gradient(270deg,#c9f5ff,#d8c1ff,#c9f5ff);
+    background-size:400% 400%;
+    animation:bg 4s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+h1{
+    text-align:center;
+    color:#fff;
+    padding:30px 0 10px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+    padding:20px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.back{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.back a{
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>📸 Kho ảnh lớp 12C2</h1>
+
+<div class="gallery">
+    <img src="anh1.jpg">
+    <img src="anh2.jpg">
+    <img src="anh4.jpg">
+    <img src="anh5.jpg">
+</div>
+
+<div class="back">
+    <a href="lop.html">⬅ Quay lại trang lớp</a>
+</div>
+
+</body>
+</html>
